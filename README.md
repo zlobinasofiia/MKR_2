@@ -223,4 +223,5 @@ int main(void)
 
 <img width="333" height="48" alt="Знімок екрана 2026-12-06 194016" src="https://github.com/user-attachments/assets/ff4904bf-0633-4366-8d62-8c86fa5bc611" />
 
+<img width="355" height="47" alt="Знімок екрана 2026-12-06 211837" src="https://github.com/user-attachments/assets/16a037be-f725-4486-bff1-5f9fc42495a5" />
 
